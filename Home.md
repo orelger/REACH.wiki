@@ -9,4 +9,5 @@ The project is written in Java and we used with swing for creating User Inteface
 
 ## So, what is REACH?
 RHEACH is an app that gives you an easy way to contact with freelancer or contractor and tell him about your problem and get a bid for it.
-![bgpic](https://github.com/orelger/REACH/blob/master/BgImg1.png)
+
+
